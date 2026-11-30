@@ -1,13 +1,13 @@
 {
   "name": "ryadom-video-interview",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Видеособеседования один на один",
   "author": "lazutinkirill468-dev",
   "main": "electron-main.cjs",
   "scripts": {
     "start": "electron .",
     "check": "node --check app.js && node --check electron-main.cjs",
-    "dist:win": "electron-builder --win nsis"
+    "dist:win": "electron-builder --win nsis --publish never"
   },
   "devDependencies": {
     "electron": "^45.5.0",

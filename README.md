@@ -36,8 +36,8 @@ npm run dist:win
 Отправка тега версии, например `v1.0.0`, запускает workflow `.github/workflows/release.yml`. Он собирает установщик на Windows и прикрепляет его к GitHub Release:
 
 ```sh
-git tag v1.0.0
-git push origin v1.0.0
+git tag v1.0.1
+git push origin v1.0.1
 ```
 
 Релизы: <https://github.com/lazutinkirill468-dev/-9/releases>.
